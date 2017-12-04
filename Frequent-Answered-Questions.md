@@ -3,7 +3,13 @@
 # Frequently Answered Questions
 
 
-When something is not working the way you want or if you don’t know how to do something in HTML/CSS one of the first things you should try is Google. Say you don’t know how to make the font larger, google something along the lines of: **`CSS make font larger.`** Or if you can’t put the image in the center of a div google: **`CSS position image center div.`**
+When something is not working the way you want or if you don’t know how to do something in HTML/CSS one of the first things you should try is Google. Say you don’t know how to make the font larger, google something along the lines of:
+
+**`CSS make font larger.`**
+
+Or if you can’t put the image in the center of a div google:
+
+**`CSS position image center div.`**
 
 Careful word choice is more important here than grammar. If you can’t find the solution try changing words. Usually the answers to the questions about CSS and HTML are answered best on websites like StackOverflow and W3Schools. If you are looking at best answers on StackOverflow make sure you also carefully **`read the question`** as you might try to use the solution for a different problem. 
 
@@ -55,7 +61,6 @@ Please refer to
 https://learn.shayhowe.com/html-css/positioning-content/
 
 Chapters 4 and 5 to get to know how to position elements.
-
 
 
 
