@@ -1,6 +1,6 @@
 ![UbiqumLogo](https://ubiqum.com/marketing/ubiqum.png)
 
-# Frequently Answered Questions
+# Frequently Asked Questions
 
 
 When something is not working the way you want or if you don’t know how to do something in HTML/CSS one of the first things you should try is Google. Say you don’t know how to make the font larger, google something along the lines of:
